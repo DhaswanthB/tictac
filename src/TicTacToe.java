@@ -1,6 +1,6 @@
 import java.util.Random;
 
-public class TicTacToe {
+public class TicTacToe{
 
     static char playerSymbol;
     static char computerSymbol;
